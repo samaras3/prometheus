@@ -47,3 +47,10 @@ func TestXor2STChunk(t *testing.T) {
 	},
 	)
 }
+
+func TestXor2STotelChunk(t *testing.T) {
+	testChunkSTHandling(t, ValFloat, func() Chunk {
+		return NewXOR2STotelChunk()
+	},
+	)
+}
